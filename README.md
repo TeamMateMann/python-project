@@ -93,7 +93,7 @@ Enemies get stronger as the player's level increases.
 ------------------------------------------------------
 
 There are still plenty of improvements I'd like to add, like animations, effects, and sound.
-Since the code is already over 1,000 lines, I'm putting those on hold for now—the list of ideas is pretty much endless. Might add them in the next version (1.1).
+Since the code is already over 1,000 lines, I'm putting those on hold for now, since the list of ideas is pretty much endless. Might add them in the next version (1.1).
 Hope you enjoy the game, and sorry if there are any bugs or rough edges. Thanks for reading this far!
 Made By: Frazier
 Version 1.0
