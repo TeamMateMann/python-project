@@ -1,0 +1,99 @@
+CATALYST PROTOCOL: ELEMENTAL CONVERGENCE - Game Guide
+------------------------------------------------------
+
+1. MAIN CONTROL:
+- W / A / S / D  → Pergerakan Player (Kiri, Kanan, Atas, Bawah)
+- Mouse (Left Click) → Mengganti elemen (Fire, Nature, Electric, Water)
+- Arah mouse → Menentukan arah tembakan (ada sniper line untuk membantu juga)
+- ESC → Pause / Resume Game
+- R → Restart saat Game Over
+- SPACE → Mulai game
+
+------------------------------------------------------
+
+2. ELEMENT SYSTEM:
+- Fire
+- Water
+- Electric
+- Nature
+
+Setiap elemen memiliki counter terhadap elemen lain:
+- Fire > Nature
+- Nature > Electric
+- Electric > Water
+- Water > Fire
+
+Jika terjadi counter-element, maka damage:
+- Counter → 2x damage
+- Equal → 1x damage
+- Weak → 0.5x damage
+
+------------------------------------------------------
+
+3. REACTION SYSTEM:
+Jika terjadi counter elemen yang tepat, maka akan terjadi efek khusus:
+- Fire + Nature → Burning
+- Nature + Electric → Overgrowth
+- Electric + Water → Electro-Charged
+- Water + Fire → Vaporize
+
+------------------------------------------------------
+
+4. UPGRADE SYSTEM:
+Setiap naik level, player dapat memilih 1 upgrade dari 15 jenis power up yang tersedia, dengan masing-masingnya dapat ditingkatkan ke level 3.
+
+Kategori upgrade:
+A. Combat Buffs:
+- Rapid Protocol - Meningkatkan ATK SPD player.
+- Elemental Exploit - Meningkatkan damage counter-element.
+- Multi-Core Output - Meningkatkan jumlah peluru.
+- Toxic Field - Ada area di sekitar player (berwarna kuning) yang mendamage musuh.
+- Overcharged Rounds - Meningkatkan ukuran peluru.
+
+B. Core Enhancements:
+- Reinforced Core - Meningkatkan max HP player.
+- Kinetic Dampener - Mengurangi penerimaan damage dari musuh.
+- Mobility Boost - Meningkatkan movement SPD player.
+- Data Assimilation - Meningkatkan pendapatan EXP.
+- Auto-Repair System - Menambahkan ability regen HP.
+
+C. Field Anomalies:
+- Vital Surge - Orb (warna hijau muda) yang dapat meng-heal player ketika diambil.
+- Barrier Pulse - Orb (warna biru muda) yang dapat memberikan immunity kepada player beberapa saat.
+- Area Detonation - Orb (warna oranye) yang dapat membuat area ledakan yang akan men-damage musuh beberapa saat.
+- Cryo Lock - Orb (warna putih - biru) yang dapat membekukan semua musuh sebentar.
+- Overdrive Catalyst - Orb (warna pink) yang dapat meningkatkan damage player 2x lipat selama beberapa saat. 
+
+------------------------------------------------------
+
+5. ENEMY PASSIVE:
+Setiap musuh memiliki elemen dan kemampuan unik yang berbeda:
+- Fire → Ukuran lebih kecil, HP lebih tipis, movement SPD lumayan cepat. (Passive: Memasuki mode "Rage Mode" di saat HP rendah -> dash cepat ke player)
+- Water → Ukuran lebih besar, HP lumayan tebal, movement SPD relatif lambat. (Passive: Membuat bubble di sekitar map yang akan mendamage player ketika melewatinya)
+- Electric → Ukuran normal, HP normal, movement SPD sedikit cepat. (Passive: Menembakkan projectile ke arah player)
+- Nature → Ukuran lebih besar, HP sangat tebal, movement SPD sangat lambat. (Passive: Saat mati, akan membelah menjadi "baby" nature sebanyak 2 yang berukuran lebih kecil)
+Musuh akan semakin kuat seiring level player meningkat.
+
+------------------------------------------------------
+
+6. SCORE SYSTEM:
+- Mengalahkan musuh → mendapatkan score.
+- Score akan meningkat lebih tinggi pada level yang lebih tinggi.
+- High score akan disimpan dalam file highscore.txt.
+- High score akan dikalkulasi setelah game over (ketika HP player = 0).
+
+------------------------------------------------------
+
+7. LEVEL SYSTEM:
+- Pada setiap level up, player dapat memilih upgrade.
+- Level maksimum adalah ketika player sudah mendapatkan seluruh upgrade (level 45-46).
+- Ketika player berhasil hidup sampai max level, maka sistem permainan akan berubah menjadi "survival mode", di mana musuh akan memasuki mode "Overclock".
+- Saat mode "Overclock", multiplier score akan meningkat, tapi pendapatan EXP berhenti.
+
+------------------------------------------------------
+
+Masih banyak improvement, seperti animasi, efek, dan sound yang bisa ditambahkan, tapi mengingat baris code nya sudah 1000+,
+jadi dipending dulu karena improvement nya limitless. Mungkin akan ditambahkan di versi selanjutnya (1.1).
+Semoga gamenya enjoyable, dan maaf kalau ada bug, masih kurang bagus. Terima kasih sudah membaca sampai sini.
+Made By: Frazier
+Version 1.0
