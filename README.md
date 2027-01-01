@@ -97,4 +97,4 @@ Since the code is already over 1,000 lines, I'm putting those on hold for now—
 Hope you enjoy the game, and sorry if there are any bugs or rough edges. Thanks for reading this far!
 Made By: Frazier
 Version 1.0
-(100 lines)
+(Make sure to install the pygame module first if it's not available yet)
