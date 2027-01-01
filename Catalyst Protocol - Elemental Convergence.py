@@ -284,6 +284,7 @@ class Enemy:
         self.size = 10
         self.skillCD = 0
         self.splittable = True #Khusus "nature" enemy
+        self.enraged = False #Khusus "fire" enemy
 
         #Atribut dasar setiap elemen musuh.
         if self.element == "fire":
@@ -344,8 +345,9 @@ class Enemy:
 
         #Ability enemy fire (rage mode).
         if self.element == "fire":
-            if self.hp < 10:
+            if self.hp < 10 and not self.enraged:
                 self.speed += 0.02 + level * 0.02
+                self.enraged = True
     
     #Menggambar enemy sendiri.
     def draw(self, camx, camy):
@@ -619,17 +621,16 @@ while True:
             pygame.quit()
             sys.exit()
             
-        #Mekanik saat level up (buttons).
-        if state == "levelup" and event.type == pygame.MOUSEBUTTONDOWN:
-            for button in Buttons:
-                if button.clicked(pygame.mouse.get_pos(), PlayerUpgrades):
-                    Name = button.data["name"]
-                    PlayerUpgrades[Name] = PlayerUpgrades.get(Name, 0) + 1
-                    state = "playing"
-
-        #Mekanik ganti element menggunakan mouse.
-        if event.type == pygame.MOUSEBUTTONDOWN:
-            if event.button == 1:
+        #Mekanik klik mouse (level up dan ganti element).
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+            if state == "levelup":
+                for button in Buttons:
+                    if button.clicked(event.pos, PlayerUpgrades):
+                        Name = button.data["name"]
+                        PlayerUpgrades[Name] = PlayerUpgrades.get(Name, 0) + 1
+                        state = "playing"
+                        break
+            elif state == "playing":
                 player.ChangeElement()
         
         #State pause/start kembali ketika pencet key ESC.
@@ -1048,6 +1049,8 @@ while True:
             DamageTexts.clear()
             Effects.clear()
             Bubbles.clear()
+            PlayerUpgrades.clear()
+            Orbs.clear()
             exp, level, score, kills = 0, 1, 0, 0
             saved = False
             state = "menu"
